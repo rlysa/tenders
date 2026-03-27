@@ -1,0 +1,5 @@
+{
+  "name": "TenderPulse AI",
+  "description": "A professional web-based tender monitoring and analysis platform that automates scraping from Kontur Zakupki, performs AI-driven document summarization, and evaluates relevance based on business service portfolios.",
+  "requestFramePermissions": []
+}
